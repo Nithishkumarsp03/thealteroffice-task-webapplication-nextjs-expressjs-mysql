@@ -1,0 +1,1 @@
+export {default as ModalInput} from "./shared/input-box";
